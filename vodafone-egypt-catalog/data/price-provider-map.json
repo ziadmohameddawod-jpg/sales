@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "products": {
+    "iphone-17-pro-256": {
+      "product_id": "42a2477c-c854-49f2-8b57-b6a363e4e5b3",
+      "title": "Apple I Phone 17 Pro Max 256GB - Deep Blue iPhone 17 Pro Max 256GB - أزرق عميق",
+      "matched_at": "2026-11-10T03:56:45.011Z"
+    },
+    "iphone-16-128": {
+      "product_id": "58d982d6-2ad2-498f-8601-90c73d2cfa3e",
+      "title": "Apple Apple iPhone 16 Single SIM, 128GB, 8GB RAM, 5G - Black موبايل ابل ايفون 16 بشريحة واحدة، 128 جيجابايت، 8 جيجابايت رام، 5G - أسود",
+      "matched_at": "2026-11-10T03:56:45.011Z"
+    },
+    "samsung-a17-128": {
+      "product_id": "63ae5eac-75bb-40a5-9e34-2dc8c61b02f4",
+      "title": "Samsung Samsung Galaxy A17 5G (Blue, 6GB RAM, 128GB Storage) | 50 MP No Shake Camera | Gemini Live | Circle to Search | Super AMOLED | Corning Gorilla Glass Victus | 7.5mm Sleek | AI سامسونج جالاكسي A17 5G (أزرق، 6GB رام، 128GB مساحة تخزين)",
+      "matched_at": "2026-11-10T03:56:45.011Z"
+    },
+    "samsung-a17-256": {
+      "product_id": "234982f7-5987-45b7-9b5e-cf35e548f8cd",
+      "title": "Samsung Galaxy A17 5G 8GB Ram / 256GB - Black سامسونج جالكسي A17 5G 8GB رام / 256GB - أسود",
+      "matched_at": "2026-11-10T03:56:45.011Z"
+    },
+    "iphone-16-pro-128": {
+      "product_id": "8967e4c5-8722-4d87-a1e3-617e3e029d48",
+      "title": "Apple Refurbished Apple iPhone 16 Pro Single SIM, 128GB, 8GB RAM, 5G - Desert Titanium موبايل ابل ايفون 16 برو مجدد بشريحة اتصال واحدة، 128GB، 8GB رام، 5G - تيتانيوم صحراوي",
+      "matched_at": "2026-11-10T03:56:45.011Z"
+    },
+    "weofly-curve2-watch": {
+      "product_id": "e17aeb75-2ba6-4fb2-94a0-94a4e9750e0f",
+      "title": "Weofly | Curve 2 Smart Watch for Women Men, 1.43\" AMOLED Smartwatch with 24/7 Health Monitoring, 178+ Sports Modes, Up to 7 Days Battery Life, 3 ATM Waterproof (Black) ساعة ذكية Weofly | Curve 2 للنساء والرجال، شاشة 1.43 بوصة AMOLED، مراقبة",
+      "matched_at": "2026-11-10T03:56:45.011Z"
+    }
+  },
+  "unresolved": {
+    "iphone-18-pro-256-glacier": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "iphone-17-256": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "iphone-17-pro-max-256": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "iphone-air-256": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "home-wireless-5g": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "home-wireless-4g": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "apple-silicone-case": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "iphone-16-plus-128": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "iphone-16-pro-max-512": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "airpods-pro-3": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "iphone-16-pro-case": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "amazfit-active-watch": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "cardoo-smartwatch-wt665": {
+      "checked_at": "2026-11-10T03:56:45.011Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    }
+  },
+  "next_product_index": 41,
+  "updated_at": "2026-11-10T03:56:45.011Z"
+}

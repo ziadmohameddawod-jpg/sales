@@ -1,0 +1,351 @@
+{
+  "provider": "PriceLens",
+  "attribution": "Prices by PriceLens",
+  "attribution_url": "https://pricelens.store",
+  "currency": "EGP",
+  "refresh_cadence_hours": 3,
+  "stale_after_hours": 24,
+  "last_attempt_at": "2026-11-10T03:56:45.011Z",
+  "last_successful_sync": null,
+  "last_partial_sync": "2026-11-10T03:56:45.011Z",
+  "sync_status": "partial",
+  "last_run_errors": [
+    {
+      "product_id": "vdsl-plus-router",
+      "message": "تعذر الاتصال بـPriceLens بعد 3 محاولات على /search?q=Vodafone%20VDSL%20Plus%20Router%20%D8%B1%D8%A7%D9%88%D8%AA%D8%B1%20VDSL: The operation was aborted due to timeout"
+    },
+    {
+      "product_id": "infinix-xw3p-watch",
+      "message": "تعذر الاتصال بـPriceLens بعد 3 محاولات على /search?q=Infinix%20Infinix%20XW3P%20Smart%20Watch%202.13-inch%20%E2%80%94%20Black: The operation was aborted due to timeout"
+    },
+    {
+      "product_id": "infinix-xw3e-watch",
+      "message": "تعذر الاتصال بـPriceLens بعد 3 محاولات على /search?q=Infinix%20Infinix%20XW3E%20Smart%20Watch%201.43-inch%20%E2%80%94%20Grey: The operation was aborted due to timeout"
+    },
+    {
+      "product_id": "infinix-xw1-watch",
+      "message": "PriceLens API 401 على /search?q=Infinix%20Infinix%20Smart%20Watch%20XW1%201.8-inch%20%E2%80%94%20Black: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"41cec9a3-1c15-4d7c-aaa7-3dd4b4aadb8"
+    },
+    {
+      "product_id": "mibro-lite3-watch",
+      "message": "PriceLens API 401 على /search?q=Mibro%20Mibro%20Smartwatch%20Lite%203%20Dark%20Gray: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"d61b27b7-5227-423f-b498-4f1e34242e76\",\"timestamp\":\"202"
+    },
+    {
+      "product_id": "amazfit-gtr4-watch",
+      "message": "PriceLens API 401 على /search?q=Amazfit%20Amazfit%20Smart%20Watch%20GTR%204%20Superspeed%20Black: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"77209ddb-fd37-4b74-96cb-b40e6ff8ae52\",\"ti"
+    },
+    {
+      "product_id": "mibro-gs-explorer",
+      "message": "PriceLens API 401 على /search?q=Mibro%20Mibro%20Smartwatch%20GS%20Explorer%20Desert%20White: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"e787b238-2d79-4bc5-816d-1edce6a0b648\",\"timesta"
+    },
+    {
+      "product_id": "apple-watch-ultra3",
+      "message": "PriceLens API 401 على /search?q=Apple%20Apple%20Watch%20Ultra%203%20Black%20with%20Black%20Alpine%20Loop: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"9f025aeb-f13f-4d6e-b452-be5258729"
+    },
+    {
+      "product_id": "redmi-watch5-lite",
+      "message": "PriceLens API 401 على /search?q=Xiaomi%20Redmi%20Watch%205%20Lite%20Black: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"c6f056d5-b6f3-4456-8981-42c091c7f024\",\"timestamp\":\"2026-11-10T04"
+    },
+    {
+      "product_id": "redmi-watch3-active",
+      "message": "PriceLens API 401 على /search?q=Xiaomi%20Redmi%20Smart%20Watch%203%20Active%20Black: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"891be13a-40ab-40c8-9d60-860ef80f7ced\",\"timestamp\":\"202"
+    },
+    {
+      "product_id": "lenovo-k11-tablet",
+      "message": "PriceLens API 401 على /search?q=Lenovo%20Lenovo%20K11%2011-inch%20Tablet%204GB%20RAM%20%2F%20128GB%20%2B%20Keyboard%20%26%20Pen%20%E2%80%94%20Luna%20Grey: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API ke"
+    },
+    {
+      "product_id": "ipad-a16-wifi-cell",
+      "message": "PriceLens API 401 على /search?q=Apple%20Apple%20iPad%20A16%20Wi-Fi%20%2B%20Cellular%20128GB%20%E2%80%94%20Blue: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"59c9f317-e5eb-4a4e-810d-14f"
+    },
+    {
+      "product_id": "xiaomi-tv-a43-2025",
+      "message": "PriceLens API 401 على /search?q=Xiaomi%20Xiaomi%20Smart%20TV%20A%2043%202025%2043-inch%20HD: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"71b87aee-df90-4dc6-acf0-1ae6f92c179a\",\"timesta"
+    },
+    {
+      "product_id": "apple-tv-4k-64",
+      "message": "PriceLens API 401 على /search?q=Apple%20Apple%20TV%204K%203rd%20Generation%20Wi-Fi%20%2F%2064GB: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"ffb37f0a-7ac4-4abd-a6f1-f80cb88ce6a1\",\"tim"
+    },
+    {
+      "product_id": "samsung-tv-65du7000",
+      "message": "PriceLens API 401 على /search?q=Samsung%20Samsung%20Crystal%204K%20UHD%20Smart%20TV%2065DU7000%2065-inch%20%E2%80%94%204K%20UHD: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"2c872311-e"
+    },
+    {
+      "product_id": "tornado-tv-32es4600",
+      "message": "PriceLens API 401 على /search?q=Tornado%20Tornado%20HD%20Shield%20DLED%20Smart%20TV%2032-inch%20%E2%80%94%20Wi-Fi: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"52fe4620-b751-4bdc-b47f-"
+    },
+    {
+      "product_id": "samsung-tv-55qn90d",
+      "message": "PriceLens API 401 على /search?q=Samsung%20Samsung%20Neo%20QLED%204K%20Smart%20TV%2055QN90D%2055-inch%20%E2%80%94%20Neo%20QLED%204K: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"cd75d78"
+    },
+    {
+      "product_id": "xiaomi-wired-earphone",
+      "message": "PriceLens API 401 على /search?q=Xiaomi%20Xiaomi%20Wired%20Earphone%20with%20Microphone%20Black%20%E2%80%94%20TAW%2FL: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"2fc9434d-363a-488c-a3"
+    },
+    {
+      "product_id": "huawei-freebuds-se4-anc",
+      "message": "PriceLens API 401 على /search?q=Huawei%20Huawei%20FreeBuds%20SE%204%20ANC%20Black: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"8c9cd5c5-17ee-446a-a7d9-91564dc0f7a3\",\"timestamp\":\"2026-"
+    },
+    {
+      "product_id": "ps5-slim-disk",
+      "message": "PriceLens API 401 على /search?q=Sony%20Sony%20PlayStation%205%20Slim%20Edition%20Console%20Disk%20Edition%20%E2%80%94%201%20Year%20Warranty: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\""
+    },
+    {
+      "product_id": "recci-tablet-holder",
+      "message": "PriceLens API 401 على /search?q=Recci%20Recci%20Tablet%20%2F%20Mobile%20Holder%20RHO-I01%20White: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"cf510c70-f9cc-4ceb-9bfe-2c662dc6ea3c\",\"ti"
+    },
+    {
+      "product_id": "oraimo-speaker-obs382",
+      "message": "PriceLens API 401 على /search?q=Oraimo%20Oraimo%20Portable%20Speaker%20OBS-382%20Space%20Grey: {\"success\":false,\"error\":{\"code\":\"UNAUTHORIZED\",\"message\":\"Invalid or inactive API key\",\"requestId\":\"5056747a-1b4c-4468-96f2-e72eaee3c656\",\"times"
+    }
+  ],
+  "coverage": {
+    "catalog_products": 146,
+    "products_attempted_this_run": 41,
+    "products_refreshed_this_run": 19,
+    "products_failed_this_run": 22,
+    "products_not_attempted_this_run": 105,
+    "mapped_products": 6,
+    "products_with_current_offers": 0,
+    "current_offers": 0,
+    "searches_performed": 19,
+    "api_daily_limit": 1000,
+    "api_remaining_after_run": 873,
+    "included_retailers": [
+      "B.TECH",
+      "2B",
+      "Raya",
+      "Tradeline"
+    ]
+  },
+  "comparisons": [
+    {
+      "product_id": "iphone-18-pro-256-glacier",
+      "title": "Apple iPhone 18 Pro",
+      "variant": "256GB — Glacier — 5G",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-17-256",
+      "title": "Apple iPhone 17",
+      "variant": "256GB — أبيض",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-17-pro-256",
+      "title": "Apple iPhone 17 Pro",
+      "variant": "256GB — Deep Blue",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": "42a2477c-c854-49f2-8b57-b6a363e4e5b3",
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "mapped",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-17-pro-max-256",
+      "title": "Apple iPhone 17 Pro Max",
+      "variant": "256GB — Cosmic Orange",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-air-256",
+      "title": "Apple iPhone Air",
+      "variant": "256GB — Sky Blue",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-16-128",
+      "title": "Apple iPhone 16",
+      "variant": "128GB — Black",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": "58d982d6-2ad2-498f-8601-90c73d2cfa3e",
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "mapped",
+      "offers": []
+    },
+    {
+      "product_id": "samsung-a17-128",
+      "title": "Samsung Galaxy A17 5G",
+      "variant": "6GB RAM / 128GB — Black",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": "63ae5eac-75bb-40a5-9e34-2dc8c61b02f4",
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "mapped",
+      "offers": []
+    },
+    {
+      "product_id": "samsung-a17-256",
+      "title": "Samsung Galaxy A17 5G",
+      "variant": "8GB RAM / 256GB — Black",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": "234982f7-5987-45b7-9b5e-cf35e548f8cd",
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "mapped",
+      "offers": []
+    },
+    {
+      "product_id": "home-wireless-5g",
+      "title": "Vodafone Home Wireless 5G Plus",
+      "variant": "راوتر منزلي 5G+",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "home-wireless-4g",
+      "title": "Vodafone Home Wireless 4G Plus",
+      "variant": "راوتر منزلي 4G+",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "apple-silicone-case",
+      "title": "Apple iPhone 17 Pro Max Silicone Case with MagSafe",
+      "variant": "Midnight",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-16-pro-128",
+      "title": "Apple iPhone 16 Pro",
+      "variant": "128GB — White Titanium",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": "8967e4c5-8722-4d87-a1e3-617e3e029d48",
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "mapped",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-16-plus-128",
+      "title": "Apple iPhone 16 Plus",
+      "variant": "128GB — White",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-16-pro-max-512",
+      "title": "Apple iPhone 16 Pro Max",
+      "variant": "512GB — White Titanium",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "airpods-pro-3",
+      "title": "Apple AirPods Pro 3",
+      "variant": "علبة شحن USB‑C",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "iphone-16-pro-case",
+      "title": "Apple iPhone 16 Pro Silicone Case with MagSafe",
+      "variant": "Denim",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "amazfit-active-watch",
+      "title": "Amazfit Active Smart Watch",
+      "variant": "Black",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "cardoo-smartwatch-wt665",
+      "title": "Cardoo Smartwatch WT665",
+      "variant": "Black",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": null,
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "unmatched",
+      "offers": []
+    },
+    {
+      "product_id": "weofly-curve2-watch",
+      "title": "Weofly Curve 2 Smart Watch",
+      "variant": "Black",
+      "as_of": "2026-11-10",
+      "provider": "PriceLens",
+      "provider_sync": true,
+      "provider_product_id": "e17aeb75-2ba6-4fb2-94a0-94a4e9750e0f",
+      "match_method": "مطابقة معرف المنتج لدى PriceLens مع العلامة والموديل والسعة/الذاكرة؛ اللون يُشترط عند ظهوره في تفاصيل العرض.",
+      "match_status": "mapped",
+      "offers": []
+    }
+  ]
+}
