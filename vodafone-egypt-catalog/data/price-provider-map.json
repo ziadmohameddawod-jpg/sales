@@ -30,6 +30,11 @@
       "product_id": "e17aeb75-2ba6-4fb2-94a0-94a4e9750e0f",
       "title": "Weofly | Curve 2 Smart Watch for Women Men, 1.43\" AMOLED Smartwatch with 24/7 Health Monitoring, 178+ Sports Modes, Up to 7 Days Battery Life, 3 ATM Waterproof (Black) ساعة ذكية Weofly | Curve 2 للنساء والرجال، شاشة 1.43 بوصة AMOLED، مراقبة",
       "matched_at": "2026-11-10T03:56:45.011Z"
+    },
+    "anker-q11i-headphones": {
+      "product_id": "e061e1cb-ab13-4e02-8116-a3a200132362",
+      "title": "Soundcore Soundcore by Anker Q11i Wireless Over-Ear Bluetooth Headphones A3005HA1 سماعات رأس لاسلكية فوق الأذن بلوتوث ساوندكور من أنكر Q11i برقم A3005HA1",
+      "matched_at": "2026-11-12T04:00:02.073Z"
     }
   },
   "unresolved": {
@@ -84,8 +89,28 @@
     "cardoo-smartwatch-wt665": {
       "checked_at": "2026-11-10T03:56:45.011Z",
       "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "anker-soundcore-glow": {
+      "checked_at": "2026-11-12T04:00:02.073Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "jbl-grip-speaker": {
+      "checked_at": "2026-11-12T04:00:02.073Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "marshall-kilburn-ii": {
+      "checked_at": "2026-11-12T04:00:02.073Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "redragon-h838-headphones": {
+      "checked_at": "2026-11-12T04:00:02.073Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
+    },
+    "redragon-h510-headphones": {
+      "checked_at": "2026-11-12T04:00:02.073Z",
+      "reason": "لم يظهر تطابق وحيد ودقيق للموديل والسعة/الذاكرة في بحث PriceLens."
     }
   },
-  "next_product_index": 41,
-  "updated_at": "2026-11-10T03:56:45.011Z"
+  "next_product_index": 74,
+  "updated_at": "2026-11-12T04:00:02.073Z"
 }
